@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Share Your Experience | Cherry Blossom</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="reviews.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="reviews.js" defer></script>
+</head>
+
+<body>
+
+   <!-- =========================================
+         1. HEADER
+    ========================================= -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <div class="logo-container">
+                <a href="../index.html">
+                    <img src="../assets/images/logo/logo2.jpeg" alt="Cherry Blossom Logo">
+                </a>
+
+                <span class="brand-name">CHERRY BLOSSOM</span>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="../services.html">Services</a></li>
+                <li><a href="../gallery.html">Gallery</a></li>
+                <li><a href="../reviews.html" class="active">Reviews</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <section class="add-review-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">YOUR STORY, YOUR WORDS</p>
+
+                <h2>Share Your Experience</h2>
+
+                <p>
+                    Every celebration has a special memory.
+                    Tell us about your experience with Cherry Blossom.
+                    We'd love to hear from you!
+                </p>
+
+            </div>
+
+
+            <!-- REVIEW FORM -->
+
+            <form id="customerreview">
+
+                <!-- CUSTOMER NAME -->
+
+                <div class="form-group">
+
+                    <label for="username">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Enter your name"
+                        maxlength="60"
+                        required>
+
+                </div>
+
+
+                <!-- EVENT TYPE -->
+
+                <div class="form-group">
+
+                    <label for="eventtype">Event Type</label>
+
+                    <select id="eventtype" name="eventtype" required>
+
+                        <option value="">Select your event</option>
+
+                        <option value="Birthday">Birthday</option>
+
+                        <option value="Marriage">Marriage</option>
+
+                        <option value="Corporate Event">Corporate Event</option>
+
+                        <option value="DJ Setup">DJ Setup</option>
+
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- OTHER EVENT -->
+
+                <div id="otherEventSection" class="form-group" hidden>
+
+                    <label for="eventname">Specify Your Event</label>
+
+                    <input
+                        type="text"
+                        id="eventname"
+                        name="eventname"
+                        placeholder="Enter your event name"
+                        maxlength="80">
+
+                </div>
+
+
+                <!-- STAR RATING -->
+
+                <div id="ratingSection" class="form-group">
+
+                    <label>Rate Your Experience</label>
+
+                    <div class="rating-stars">
+
+                        <input type="radio" id="rate-1"
+                            name="rating" value="1" required>
+                        <label for="rate-1">★</label>
+
+                        <input type="radio" id="rate-2"
+                            name="rating" value="2">
+                        <label for="rate-2">★</label>
+
+                        <input type="radio" id="rate-3"
+                            name="rating" value="3">
+                        <label for="rate-3">★</label>
+
+                        <input type="radio" id="rate-4"
+                            name="rating" value="4">
+                        <label for="rate-4">★</label>
+
+                        <input type="radio" id="rate-5"
+                            name="rating" value="5">
+                        <label for="rate-5">★</label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- WRITTEN REVIEW -->
+
+                <div id="reviewSection" class="form-group" hidden>
+
+                    <label for="review">Write Your Review</label>
+
+                    <textarea
+                        id="review"
+                        name="review"
+                        rows="5"
+                        maxlength="1000"
+                        placeholder="Tell us about your experience..."></textarea>
+
+                </div>
+
+
+                <!-- IMAGE UPLOAD -->
+
+                <div id="imageSection" class="form-group" hidden>
+
+                    <label for="images">Upload Event Photos (Optional)</label>
+
+                    <input
+                        type="file"
+                        id="images"
+                        name="images"
+                        accept="image/*"
+                        multiple>
+
+                    <small>You can upload up to 5 images. Maximum 5 MB per image.</small>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+
+                <button type="submit" class="primary-button">
+                    Submit Review
+                </button>
+
+            </form>
+
+
+            <!-- BACK BUTTON -->
+
+            <div class="explore-container">
+
+                <a href="reviews.html" class="outline-button">
+                    Back to Reviews
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="reviews-footer">
+
+        <div class="footer-brand">
+
+            <h2>CHERRY BLOSSOM</h2>
+
+            <p>Creating celebrations. Crafting memories.</p>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Cherry Blossom. All Rights Reserved.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
