@@ -21,19 +21,14 @@
 
 <body>
 
-    <!-- =========================================
-         1. HEADER
-    ========================================= -->
-
+    <!-- HEADER -->
     <header class="site-header">
-
         <nav class="navbar">
 
             <div class="logo-container">
                 <a href="../index.html">
                     <img src="../assets/images/logo/logo2.jpeg" alt="Cherry Blossom Logo">
                 </a>
-
                 <span class="brand-name">CHERRY BLOSSOM</span>
             </div>
 
@@ -47,25 +42,16 @@
                 <li><a href="../services/services.html">Services</a></li>
                 <li><a href="../gallery/gallery.html">Gallery</a></li>
                 <li><a href="../reviews/reviews.html">Reviews</a></li>
-                <li><a href="../contact.html">Contact</a></li>
+                <li><a href="../contact/contact.html">Contact</a></li>
             </ul>
 
         </nav>
-
     </header>
 
-
-    <!-- =========================================
-         2. ABOUT PAGE CONTENT
-    ========================================= -->
-
+    <!-- ABOUT PAGE CONTENT -->
     <main class="about-main">
 
-        <!-- =========================================
-             INTRODUCTION
-             FIRST SCREEN VISIBLE ON PAGE LOAD
-        ========================================= -->
-
+        <!-- INTRODUCTION -->
         <section class="page-intro story-screen active" id="introScreen">
 
             <div class="intro-overlay"></div>
@@ -84,23 +70,15 @@
                 </p>
 
                 <button class="discover-btn" onclick="startStory()">
-
                     Discover Our Story
-
                     <span class="button-arrow">→</span>
-
                 </button>
 
             </div>
 
         </section>
 
-
-        <!-- =========================================
-             STORY SECTION 1
-             AT THE HEART BEHIND THE CELEBRATIONS
-        ========================================= -->
-
+        <!-- STORY SECTION 1 -->
         <section class="story-section story-screen" id="storyOne">
 
             <div class="section-heading">
@@ -117,7 +95,6 @@
                 </p>
 
             </div>
-
 
             <div class="story-container">
 
@@ -151,9 +128,7 @@
 
                 </div>
 
-
-                <!-- TEMPLE ARCH PHOTO SLIDESHOW -->
-
+                <!-- STORY PHOTO SLIDESHOW -->
                 <div class="story-slideshow">
 
                     <div class="story-slides">
@@ -200,35 +175,24 @@
 
             </div>
 
-
             <!-- STORY NAVIGATION -->
-
             <div class="layer-navigation">
 
                 <button class="back-btn" onclick="goToIntro()">
-
                     ← Back
-
                 </button>
 
                 <span class="layer-counter">01 / 04</span>
 
                 <button class="next-btn" onclick="nextStory()">
-
                     Next →
-
                 </button>
 
             </div>
 
         </section>
 
-
-        <!-- =========================================
-             STORY SECTION 2
-             BEAUTY LIES IN EVERY LITTLE DETAIL
-        ========================================= -->
-
+        <!-- STORY SECTION 2 -->
         <section class="philosophy story-screen" id="storyTwo">
 
             <div class="section-heading">
@@ -245,7 +209,6 @@
                 </p>
 
             </div>
-
 
             <div class="philosophy-container">
 
@@ -279,42 +242,29 @@
 
                 </div>
 
-
                 <div class="philosophy-image">
-
                     <img src="../assets/images/about/story12.jpeg" alt="Elegant celebration details">
-
                 </div>
 
             </div>
 
-
             <div class="layer-navigation">
 
                 <button class="back-btn" onclick="previousStory()">
-
                     ← Previous
-
                 </button>
 
                 <span class="layer-counter">02 / 04</span>
 
                 <button class="next-btn" onclick="nextStory()">
-
                     Next →
-
                 </button>
 
             </div>
 
         </section>
 
-
-        <!-- =========================================
-             STORY SECTION 3
-             INSPIRED BY THE WORLD
-        ========================================= -->
-
+        <!-- STORY SECTION 3 -->
         <section class="culture-section story-screen" id="storyThree">
 
             <div class="section-heading">
@@ -331,11 +281,9 @@
 
             </div>
 
-
             <div class="culture-container">
 
                 <!-- CULTURE CARD 1 -->
-
                 <div class="culture-card">
 
                     <div class="culture-image">
@@ -356,9 +304,7 @@
 
                 </div>
 
-
                 <!-- CULTURE CARD 2 -->
-
                 <div class="culture-card">
 
                     <div class="culture-image">
@@ -379,9 +325,7 @@
 
                 </div>
 
-
                 <!-- CULTURE CARD 3 -->
-
                 <div class="culture-card">
 
                     <div class="culture-image">
@@ -404,33 +348,23 @@
 
             </div>
 
-
             <div class="layer-navigation">
 
                 <button class="back-btn" onclick="previousStory()">
-
                     ← Previous
-
                 </button>
 
                 <span class="layer-counter">03 / 04</span>
 
                 <button class="next-btn" onclick="nextStory()">
-
                     Next →
-
                 </button>
 
             </div>
 
         </section>
 
-
-        <!-- =========================================
-             STORY SECTION 4
-             OUR PROMISE
-        ========================================= -->
-
+        <!-- STORY SECTION 4 -->
         <section class="promise-section story-screen" id="storyFour">
 
             <div class="promise-content">
@@ -467,21 +401,16 @@
 
             </div>
 
-
             <div class="layer-navigation">
 
                 <button class="back-btn" onclick="previousStory()">
-
                     ← Previous
-
                 </button>
 
                 <span class="layer-counter">04 / 04</span>
 
                 <button class="next-btn" onclick="finishStory()">
-
                     Finish
-
                 </button>
 
             </div>
@@ -489,15 +418,11 @@
         </section>
 
     </main>
-    <!-- =========================================
-         4. JAVASCRIPT
-    ========================================= -->
 
+    <!-- JAVASCRIPT -->
     <script>
 
-        /* =========================================
-           MOBILE NAVIGATION
-        ========================================= */
+        /* MOBILE NAVIGATION */
 
         const menuToggle = document.getElementById("menuToggle");
         const navLinks = document.getElementById("navLinks");
@@ -513,9 +438,7 @@
         });
 
 
-        /* =========================================
-           STORY LAYER NAVIGATION
-        ========================================= */
+        /* STORY LAYER NAVIGATION */
 
         const introScreen = document.getElementById("introScreen");
 
@@ -621,9 +544,7 @@
         }
 
 
-        /* =========================================
-           AUTOMATIC STORY SLIDESHOW
-        ========================================= */
+        /* AUTOMATIC STORY SLIDESHOW */
 
         const slides = document.querySelectorAll(".story-slide");
 
